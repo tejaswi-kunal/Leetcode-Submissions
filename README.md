@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3661-maximum-walls-destroyed-by-robots) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Sorting
 |  |
 | ------- |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3556-sum-of-largest-prime-substrings](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tejaswi-kunal/Leetcode-Submissions/tree/master/3875-construct-uniform-parity-array-i) |
