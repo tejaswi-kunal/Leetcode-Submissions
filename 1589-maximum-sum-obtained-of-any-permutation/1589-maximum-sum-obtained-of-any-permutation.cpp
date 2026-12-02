@@ -1,44 +1,39 @@
 class Solution {
 public:
-    const int m = (int)1e9+7;
+    const int m=(int)1e9+7;
     int maxSumRangeQuery(vector<int>& nums, vector<vector<int>>& req) 
     {
-        // first we have to find the max sum 
-        map<int,int>mp;
+        int n=nums.size();
+        vector<int>count_idx(n+1);
 
+        // now we have to apply the range updates to find what is the count of each index 
         for(auto &it : req)
         {
-            mp[it[0]]++;
-            mp[it[1]+1]--;
+            count_idx[it[0]]++;
+            count_idx[it[1]+1]--;
         }
 
-        // now we have to find all index intersection points 
-        int n=nums.size();
-        vector<int>idx_count(n);
-        int count =0;
-        for(int line=0;line<n;line++)
-        {
-            if(mp.find(line)!=mp.end())
-            {
-                count+=mp[line];
-            }
-            idx_count[line]=count;
-        }
-        sort(idx_count.begin(),idx_count.end(),greater<int>());
-        sort(nums.begin(),nums.end(),greater<int>());
-        int i=0;
         int sum=0;
-        for(auto &it : idx_count)
+        for(int i=0;i<=n;i++)
         {
-            if(!it)
-            {
-                return sum;
-            }
-
-            sum=(1LL*sum+(it*1LL*nums[i])%m)%m;
-            i++;
+            sum=count_idx[i]+sum;
+            count_idx[i]=sum;
         }
 
-        return sum;
+        sort(count_idx.begin(),count_idx.end(),greater<int>());
+        sort(nums.begin(),nums.end(),greater<int>());
+
+        int ans=0;
+        for(int i=0;i<n;i++)
+        {
+            if(count_idx[i]==0)
+            {
+                return ans;
+            }
+            ans=(1LL*ans+(1LL*nums[i]*count_idx[i])%m)%m;
+        }
+
+        return ans;
+        
     }
 };
